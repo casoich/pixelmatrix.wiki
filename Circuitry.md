@@ -5,4 +5,6 @@ I don't have a schematic for the circuit, because frankly I just laid the compon
 
 I also had a 1000µF capacitor across the power leads, to buffer out power-up spikes, which could fry the lights.
 
-The power supply is a [5V 10A switching power supply](https://www.adafruit.com/product/658), which is actually NOT sufficient to run all the LEDs at full white brightness, but with the light shows I had planned, it was enough
+The power supply is a [5V 10A switching power supply](https://www.adafruit.com/product/658), which is actually NOT sufficient to run all the LEDs at full white brightness, but with the light shows I had planned, it was enough.
+
+Note that in the picture, the two utility buttons are connected to pins #21 and #20. It turned out that pin #20 was reserved for some other function, so I had to move that switch to pin #6. The switch closest to the ethernet was the "change show" utility switch, and the other was patched into the `Adafruit-GPIO_Halt` lib, to do a clean shutdown of the Pi. (I also never use it. ;-) )
