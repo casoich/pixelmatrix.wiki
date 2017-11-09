@@ -1,2 +1,7 @@
 ## Construction
 
+The RasPi was mounted at the "bottom" end of the pipe, and a 5V, 10A power brick mounted at the top. this allows the computer to be at the most accessible end, if future hardware mods to the circuitry are needed.
+
+The whole tube was surrounded by a spiral of thick armature (Aluminum) wire, and a sleeve of "poultry netting" (aka chicken wire) was formed around and tied to the armature wire, and then shaped by hand to give it a organic look. This was fastened to the PVC tube in several random spots by drilling pilot holes (roughly aligned under the armature spiral) and inserting 1 3/4" drywall screws. Short bits of craft wire tied the screw heads to the wire spiral.
+
+This was covered in randomly-torn tracing vellum paper, in strips about 8" by 1 1/2", wet with a solution of 1 part Mod-Podge to 3 parts water. I had a fan blowing down along the length of the tube, to dry sections as I was working on it. (I had to have the lamp laying horizontal for this, since the paper was not "sticky" enough to be placed vertically.)
