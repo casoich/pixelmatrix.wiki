@@ -10,7 +10,7 @@ The light scheme I'm using for this project is a rectangular matrix of pixels (*
 		lightPos+=(pixelrow-x-1)
 	    return lightPos
 
-For some of the routines, I also use a python bitmap object to be able to do things like draw text to the matrix (helpful to do things like scroll the IP, or display the frame count.) Most of the routines in 
+For some of the routines, I also use a python bitmap object to be able to do things like draw text to the matrix (helpful to do things like scroll the IP, or display the frame count.) Most of the routines in the [pixelmatrix.py](https://github.com/casoich/pixelmatrix/blob/master/Adafruit_DotStar_Pi/pixelmatrix.py) script are self-explanatory.
 
 ***
 ### _Notes_
