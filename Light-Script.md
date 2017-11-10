@@ -15,3 +15,4 @@ For some of the routines, I also use a python bitmap object to be able to do thi
 ***
 ### _Notes_
 1. I believe I found a memory leak in the `Adafruit_DotStar_Pi` library that causes a memory leak every time there is a call to the`.color()` method in their `dotstar.c`library. I've documented it on their [library page](https://github.com/adafruit/Adafruit_DotStar_Pi/issues/15) . It will eventually consume all available memory on the Pi and crash the process (not good for a project that's supposed to be a light sculpture). My script includes a Python method that performs the same function, but does not leak.
+2. I am using Python 2.7.x and _not_ 3.0.x. This is what the library originally used, and I think that trying to use this script with Python 3.0.x will probably break some stuff.
