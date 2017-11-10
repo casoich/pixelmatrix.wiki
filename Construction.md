@@ -1,3 +1,6 @@
+![The mounted lights wihout the paper shade](https://github.com/casoich/pixelmatrix/blob/master/wikipix/IMG_0712.JPG)
+**Excuse the weird rotations of some of the photos. Apparently the GitHub markdown does not read the EXIF metadata of photos. Tilt your head! ;-) **
+
 The RasPi was mounted at the "bottom" end of the pipe, and a 5V, 10A power brick mounted at the top. this allows the computer to be at the most accessible end, if future hardware mods to the circuitry are needed. There is a threaded rod that spans the top of the PVC pipe (about 3/4" down from the edge) that is used for the hanger support. The pipe bears the entire weight of the light; the shade is suspended out from the tube, and not attached to the mounting at all.
   
 **Test positioning for mounting the Pi. It is held in with two screws on the ethernet-side mounting holes.**
