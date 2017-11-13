@@ -1,7 +1,7 @@
 # PixelMatrix
 
 
-### The **PixelMatrix** project, a LED-lamp light sculpture that uses a Raspberry Pi 3 to drive 280 LEDs, along with a NodeJS server to serve Angular-based control pages to the local subnet. 
+### The **PixelMatrix** project, a LED light sculpture that uses a Raspberry Pi 3 to drive 280 LEDs, along with a NodeJS server to serve Angular-based control pages to the local subnet. 
 ![PixelMatrix running](https://github.com/casoich/pixelmatrix/blob/master/wikipix/IMG_1676c.jpg)
 
 ## [Circuitry](https://github.com/casoich/pixelmatrix/wiki/Circuitry)
