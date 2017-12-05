@@ -1,3 +1,4 @@
+![counter display](https://github.com/casoich/pixelmatrix/blob/master/wikipix/Iteration%20counter.png)
 The script that actually runs the lights is in Python, and is loosely based off of this project: [DotStar Pi Painter](https://learn.adafruit.com/dotstar-pi-painter/). it includes a sub-project, the [Adafruit GPIO Halt](https://github.com/adafruit/Adafruit-GPIO-Halt) utility, that allows for a clean shutdown of the Raspberry Pi via a hardware button push.
 
 The light scheme I'm using for this project is a rectangular matrix of pixels (**PixelMatrix**, get it?) in a 28x10 configuration. I use various methods for drawing to the matrix, depending on the light show. I can calculate the serial position of the light from *x,y* coordinates with the following routine (which takes into account zig-zag nature of the light positions):
